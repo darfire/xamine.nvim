@@ -1,19 +1,19 @@
-# xamine
+# xamine.nvim
 
 Code review comments for Neovim (0.10+). Comments belong to named **reviews**;
 you can keep several reviews per repository and switch between them.
 
-Works on its own. With [rediff](../rediff) installed, a review remembers the ref
+Works on its own. With [rediff.nvim](../rediff.nvim) installed, a review remembers the ref
 it was made against and switches the diff to it when opened.
 
 ## Install
 
 ```lua
 -- lazy.nvim
-{ 'you/xamine', opts = {} }
+{ 'you/xamine.nvim', opts = {} }
 -- with rediff
-{ 'you/rediff', opts = {} },
-{ 'you/xamine', opts = {} },
+{ 'you/rediff.nvim', opts = {} },
+{ 'you/xamine.nvim', opts = {} },
 ```
 
 ## Reviews
@@ -99,7 +99,7 @@ Highlight groups: `XamineComment`, `XamineCommentSign`.
 ## Tests
 
 ```sh
-nvim --headless -u NONE -l tests/run.lua   # uses ../rediff (or $REDIFF) if present
+nvim --headless -u NONE -l tests/run.lua   # uses ../rediff.nvim (or $REDIFF) if present
 ```
 
 ## Not yet

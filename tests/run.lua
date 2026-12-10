@@ -1,8 +1,8 @@
 -- Headless tests. Run with:
 --   nvim --headless -u NONE -l tests/run.lua
--- The rediff integration tests use ../rediff (or $REDIFF) when present.
+-- The rediff integration tests use ../rediff.nvim (or $REDIFF) when present.
 local root = vim.fn.fnamemodify(debug.getinfo(1, 'S').source:sub(2), ':p:h:h')
-local rediff_dir = vim.env.REDIFF or vim.fn.fnamemodify(root .. '/../rediff', ':p'):gsub('/$', '')
+local rediff_dir = vim.env.REDIFF or vim.fn.fnamemodify(root .. '/../rediff.nvim', ':p'):gsub('/$', '')
 vim.opt.runtimepath:prepend(root)
 vim.cmd('runtime plugin/xamine.lua')
 
